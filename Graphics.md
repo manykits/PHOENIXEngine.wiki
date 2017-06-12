@@ -1,0 +1,1 @@
+These page was about to learn the core concept about the graphics stuff in PhoenixIoT
