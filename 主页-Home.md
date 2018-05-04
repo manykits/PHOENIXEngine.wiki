@@ -16,3 +16,8 @@ time. Just send all the logic codes to "AppPlayer", you can see the result immed
 
 ## 机器人开发 Robot Dev
 PHOENIXEngine内置了对2.0/4.0蓝牙的集成，同时内置对Arduino协议的原生支持。借助ORGBSlam，你可以完成对室内环境的三维重建，并且确定机器自身所在的位置完成机器人空间定位。
+
+# 特性
+
+# 欢迎
+PHOENIXEngine是一个非常年轻的引擎，它的架构犹如凤凰一般典雅别致。她几乎不适用复杂的设计模式，一切追求以最直接明白的方式呈现于你，为的是帮助更加方便的完成所需的工作。愿你在开发的过程中体会到快乐！
