@@ -1,3 +1,2 @@
-PhoenixCreate cross engine to create Games/AR/IoT
-
-www.phoenixcreate.org
+cross platform engine to create Games/AR/Robot
+www.manykit.com
