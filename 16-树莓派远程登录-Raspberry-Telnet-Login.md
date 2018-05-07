@@ -59,7 +59,8 @@ putty只有控制台命令行，没有界面。在Rapberry Pi Configuration中�
 # Windows和树莓派文件传输
 
 为树莓派安装ftp软件：
-     sudo apt-get install vsftpd  
+     
+    sudo apt-get install vsftpd  
 
 修改配置
 
