@@ -27,10 +27,10 @@ would you like to enter a view-only password(y/n)?
 	获得ip例如：172.16.1.51
 
 
-下载VNC-Viewer: http://url.cn/4A0YNWt
+下载VNC-Viewer: https://pan.baidu.com/s/1uH5Fd29g_XbAjX4GkEztlA
 
 	
-	使用VNC-Viewer-5.3.2-Windows-64bit.exe;在VNCServer 输入 172.16.1.51::5901；在 Password 输入 “连接密码” 登录
+	使用VNC-Viewer-5.3.2-Windows-64bit.exe;在VNCServer 输入 172.16.1.51::5901或者172.16.1.51::1；在 Password 输入 “连接密码” 登录
 	
 
 ## 2.远程登录法
