@@ -48,7 +48,7 @@ would you like to enter a view-only password(y/n)?
 
 putty只有控制台命令行，没有界面。在Rapberry Pi Configuration中，启用树莓派SSH功能。
 
-	下载putty: http://url.cn/4A0aLzo
+	下载putty: 
 
 	打开putty（如果无法启动，以管理员身份启动）。输入连接ip地址，打开，在控制台中输入
 
@@ -58,8 +58,8 @@ putty只有控制台命令行，没有界面。在Rapberry Pi Configuration中�
 
 # Windows和树莓派文件传输
 
-	下载FileZilla: http://url.cn/4A0rQhv
-
+	下载FileZilla: https://pan.baidu.com/s/1zEqeOvPmgAluohQMscyaig
+目录为MANYKIT/Raspberry
 	在主机输入sftp + ip地址，例如：sftp://172.16.1.51
 	
 	输入树莓派用户名和密码，端口不用个输入，点击快速连接
