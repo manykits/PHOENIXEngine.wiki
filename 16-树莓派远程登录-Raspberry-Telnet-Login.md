@@ -59,19 +59,19 @@ putty只有控制台命令行，没有界面。在Rapberry Pi Configuration中�
 # Windows和树莓派文件传输
 
 为树莓派安装ftp软件：
-        sudo apt-get install vsftpd  
+     sudo apt-get install vsftpd  
 
 修改配置
 
-        sudo nano /etc/vsftpd.conf
-        #不允许匿名访问  
-        anonymous_enable=NO  
-        #允许本地用户访问  
-        local_enable=YES  
-        #允许写操作  
-        write_enable=YES  
-        #设置上传后文件默认权限umask  文件权限为rwxr-wr-w  
-        umask=022
+    sudo nano /etc/vsftpd.conf
+    #不允许匿名访问  
+    anonymous_enable=NO  
+    #允许本地用户访问  
+    local_enable=YES  
+    #允许写操作  
+    write_enable=YES  
+    #设置上传后文件默认权限umask  文件权限为rwxr-wr-w  
+    umask=022
   
 存盘退出，重新启动ftp服务器：
         
