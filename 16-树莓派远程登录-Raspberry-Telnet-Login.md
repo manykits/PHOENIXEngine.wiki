@@ -33,7 +33,7 @@ would you like to enter a view-only password(y/n)?
 	
 	使用VNC-Viewer-5.3.2-Windows-64bit.exe;在VNCServer 输入 172.16.1.51::5901或者172.16.1.51::1；在 Password 输入 “连接密码” 登录
 	
-
+![vncconnect](https://github.com/manykits/PHOENIXEngine/blob/master/docs/img/vncconnect.png?raw=true)
 ## 2.远程登录法
 
 需预先安装VNC（见VNC法）
