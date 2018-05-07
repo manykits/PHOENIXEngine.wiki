@@ -62,4 +62,4 @@ putty只有控制台命令行，没有界面。在Rapberry Pi Configuration中�
 目录为MANYKIT/Raspberry
 	在主机输入sftp + ip地址，例如：sftp://172.16.1.51
 	
-	输入树莓派用户名和密码，端口不用个输入，点击快速连接
+	输入树莓派用户名和密码，端口不用输入，点击快速连接
