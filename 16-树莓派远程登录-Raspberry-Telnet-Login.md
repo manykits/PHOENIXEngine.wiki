@@ -71,8 +71,8 @@ putty只有控制台命令行，没有界面。在Rapberry Pi Configuration中�
     local_enable=YES  
     #允许写操作  
     write_enable=YES  
-    #设置上传后文件默认权限umask  文件权限为rwxr-wr-w  
-    umask=022
+    #设置上传后文件默认权限local_umask
+    local_umask = 022
   
 存盘退出，重新启动ftp服务器：
         
