@@ -74,7 +74,8 @@ putty只有控制台命令行，没有界面。在Rapberry Pi Configuration中�
         umask=022
   
 存盘退出，重新启动ftp服务器：
-        sudo service vsftpd restart  
+        
+    sudo service vsftpd restart  
 
 Windows上下载FileZilla: https://pan.baidu.com/s/1zEqeOvPmgAluohQMscyaig
 目录为MANYKIT/Raspberry
