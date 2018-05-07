@@ -12,7 +12,7 @@
 	点击文件夹图标选择之前下载的镜像文件
 ![	select_image](https://github.com/manykits/PHOENIXEngine/blob/master/docs/img/select_image.png) 
 
-### 第三步yy
+### 第三步
 	在设备下拉框选择插入的SD卡(一定要选对，写入操作会进行格式化操作）
 ![	select_dev](https://github.com/manykits/PHOENIXEngine/blob/master/docs/img/select_dev.png)
 ### 第四步
