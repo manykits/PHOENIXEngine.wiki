@@ -82,4 +82,4 @@ Windows上下载FileZilla: https://pan.baidu.com/s/1zEqeOvPmgAluohQMscyaig
 目录为MANYKIT/Raspberry
 
 	在主机输入sftp + ip地址，例如：sftp://172.16.1.51
-	输入树莓派用户名和密码，端口不用输入，点击快速连接
+	输入树莓派用户名“pi”和密码“raspberry”登录，端口不用输入，点击快速连接
