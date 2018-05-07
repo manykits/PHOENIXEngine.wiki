@@ -17,3 +17,5 @@
 ![	select_dev](https://github.com/manykits/PHOENIXEngine/blob/master/docs/img/select_dev.png)
 ### 第四步
 	点击"写入"等待完成。
+
+完成后将SD卡插入树莓派卡槽开启电源，树莓派即可启动。
