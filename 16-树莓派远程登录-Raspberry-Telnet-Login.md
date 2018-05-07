@@ -58,8 +58,25 @@ putty只有控制台命令行，没有界面。在Rapberry Pi Configuration中�
 
 # Windows和树莓派文件传输
 
-	下载FileZilla: https://pan.baidu.com/s/1zEqeOvPmgAluohQMscyaig
-目录为MANYKIT/Raspberry
+为树莓派安装ftp软件：
+        sudo apt-get install vsftpd  
+
+修改配置
+        sudo nano /etc/vsftpd.conf
+        #不允许匿名访问  
+        anonymous_enable=NO  
+        #允许本地用户访问  
+        local_enable=YES  
+        #允许写操作  
+        write_enable=YES  
+        #设置上传后文件默认权限umask  文件权限为rwxr-wr-w  
+        umask=022
+  
+存盘退出，重新启动ftp服务器：
+        sudo service vsftpd restart  
+
+        Windows上下载FileZilla: https://pan.baidu.com/s/1zEqeOvPmgAluohQMscyaig
+        目录为MANYKIT/Raspberry
 	在主机输入sftp + ip地址，例如：sftp://172.16.1.51
 	
 	输入树莓派用户名和密码，端口不用输入，点击快速连接
