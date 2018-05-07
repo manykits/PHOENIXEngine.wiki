@@ -1,6 +1,6 @@
 # Windows登录树莓派方法
 
-##1.VNC法
+## 1.VNC法
 
 vnc方法登录，无法在windows和linux之间使用复制黏贴功能
 
@@ -33,7 +33,7 @@ would you like to enter a view-only password(y/n)?
 	使用VNC-Viewer-5.3.2-Windows-64bit.exe;在VNCServer 输入 172.16.1.51::5901；在 Password 输入 “连接密码” 登录
 	
 
-##2.远程登录法
+## 2.远程登录法
 
 需预先安装VNC（见VNC法）
 
@@ -43,7 +43,7 @@ would you like to enter a view-only password(y/n)?
 
 使用windows远程桌面连接登录
 
-##3.Putty法
+## 3.Putty法
 
 putty只有控制台命令行，没有界面。在Rapberry Pi Configuration中，启用树莓派SSH功能。
 
@@ -55,7 +55,7 @@ putty只有控制台命令行，没有界面。在Rapberry Pi Configuration中�
 
 	password:raspberry
 
-#Windows和树莓派文件传输
+# Windows和树莓派文件传输
 
 	下载FileZilla: http://url.cn/4A0rQhv
 
