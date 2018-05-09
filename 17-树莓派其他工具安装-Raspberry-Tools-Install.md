@@ -33,10 +33,10 @@
 
 ### 安装音乐播放器
 
-   sudo apt-get install mplayer2
+    sudo apt-get install mplayer2
 
-   sudo apt-get install mplayer-gui
+    sudo apt-get install mplayer-gui
 
 ### 安装视频播放器
 
-   sudo apt-get install vlc
+    sudo apt-get install vlc
