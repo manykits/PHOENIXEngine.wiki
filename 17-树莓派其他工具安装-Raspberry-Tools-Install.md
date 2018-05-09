@@ -30,3 +30,7 @@
 ### USB话筒驱动
 
     sudo modprobe snd_bcm2835
+
+### 安装音乐播放器
+
+   sudo apt-get install mplayer2
