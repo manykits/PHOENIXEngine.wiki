@@ -34,3 +34,7 @@
 ### 安装音乐播放器
 
    sudo apt-get install mplayer2
+
+### 安装视频播放器
+
+   sudo apt-get install vlc
