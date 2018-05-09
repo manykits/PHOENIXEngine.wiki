@@ -22,3 +22,7 @@
     git clone https://github.com/manykits/MJPG-Streamer.git
     
     参照manykits/MJPG-Streamer md文件进行安装
+
+### 安装CMake
+    
+    sudo apt-get install cmake
