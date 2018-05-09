@@ -12,3 +12,7 @@
 安装OpenGLES库
 
     sudo apt-get install libgles2-mesa-dev
+
+### 安装Arduino
+
+    sudo apt-get install arduino
