@@ -15,7 +15,7 @@ PHOENIXEngine was written in c++, and exported to Lua. With script language you 
 time. Just send all the logic codes to "AppPlayer", you can see the result immediately.
 
 ## 机器人开发 Robot Dev
-PHOENIXEngine内置了对2.0/4.0蓝牙的集成，同时内置对Arduino协议的原生支持。借助ORGBSlam，你可以完成对室内环境的三维重建，并且确定机器自身所在的位置完成机器人空间定位。
+PHOENIXEngine内置了对2.0/4.0蓝牙的集成，同时内置对Arduino协议的原生支持。借助Slam2D插件（内部使用HectorSlam算法），你可以完成对室内环境的重建，并且确定机器自身所在的位置完成机器人空间定位。
 
 # 特性
 
