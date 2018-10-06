@@ -47,7 +47,7 @@ PHOENIXEngine内置了对2.0/4.0蓝牙的集成，同时内置对Arduino协议�
 *   可用的基于wxWidget的Nirvana编辑器，构建场景，生产美术资源
 *   脚本系统支持，支持面向对象的Lua开发，支持全引擎导出LuaPkg文件的解析
 *   跨平台运行于Windows，Android，IOS，Linux/LinuxARM
-*   机器人SLAM框架，ORBSlam配合示例，配合PHOENIXFrame机器人，构架个人机器人
+*   机器人SLAM框架，HectorSlam配合示例，配合PHOENIXFrame机器人，构建个人机器人
 
 # 欢迎
-PHOENIXEngine是一个非常年轻的引擎，它的架构犹如凤凰一般典雅别致。她几乎不适用复杂的设计模式，一切追求以最直接明白的方式呈现于你，为的是帮助更加方便的完成所需的工作。愿你在开发的过程中体会到快乐！
+PHOENIXEngine是一个非常年轻的引擎，架构典雅别致。她几乎不适用复杂的设计模式，一切追求以最直接明白的方式呈现于你，为的是帮助更加方便的完成所需的工作。愿你在开发的过程中体会到快乐！
