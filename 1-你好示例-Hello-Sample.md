@@ -51,3 +51,11 @@ UI被称为用户界面，这里包含各种UI控件的集合。在UI中最基�
     anim:SetPlayOnce(false)
     anim:SetFrequency(1.0)
     g_s_AnimCtrl:PlayAnim(anim)
+
+创建一个3D模型，并且加载3D资源，设置缩放和旋转相关参数，通过控制器播放一个动画。引擎蒙皮谷歌动画支持的非常强大，用户不需要将动作一个个导出来，只需要将整个模型导出来，就可以进行播放，并且通过ModelController对动画进行各种相关的操作。包含设置动画播放频率。
+
+    local ctrlSphere = ActorCtrl:New({val = 1000, _name="Sphere"})
+    ctrlSphere._val = 1000
+    model:AttachController(Cast:ToSC(ctrlSphere.__object))
+
+引擎支持面向对象的Lua编程，你可以通过创建角色控制器，操纵模型，就像UnityEngine的组件一样。	
