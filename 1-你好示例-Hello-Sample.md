@@ -15,3 +15,39 @@ UI被称为用户界面，这里包含各种UI控件的集合。在UI中最基�
 `scripts/lua/play.lua`
 
 是我们的启动脚本，当项目启动之前会调用preplay()函数，当项目启动时会调用play()函数。在play中，调用了sampleLua_Sample()函数，这里是我们所有项目功能写入的地方。
+
+    PX2_ENGINECANVAS:SetClearColor(Float4.BLACK)
+    PX2_ENGINESCENECANVAS:SetClearColor(Float4.BLACK)
+
+设置引擎Canvas和场景Canvas的清空颜色，场景Canvas是引擎Canvas的字Canvas，所以引擎的Canvas首先清空，然后场景的Canvas会覆盖引擎的Canvas进行再一次清空。
+
+    local musicName = "thelittleadventurer.mp3"
+    PX2_RM:ReWriteFileToWriteablePath("Data/SampleLua/media/music/"..musicName, musicName)
+    local dstPath = ResourceManager:GetWriteablePath()..musicName
+    PX2_SS:PlayMusic(0, dstPath, true, 0.0)
+
+将mp3文件输出到一个可写目录。mp3文件是一种流媒体文件，如果直接读入到内存，占用内存太大，通常是将其写入的一个可写目录，通过流媒体的方式进行读取。
+
+    local scene = Scene:New()
+    PX2_PROJ:SetScene(scene)
+
+创建一个场景，设置为项目的场景。
+
+    local box = PX2_CREATER:CreateMovable_Box()
+    scene:AttachChild(box)
+    box.LocalTransform:SetTranslateZ(1.0)
+    box.LocalTransform:SetUniformScale(2.0)
+
+为场景中添加一个盒子，设置位置和缩放等参数。
+
+    local model = PX2_CREATER:CreateNode_Model("Data/SampleLua/models/actors/swk/model.px2obj")
+    scene:AttachChild(model)
+    model.LocalTransform:SetUniformScale(0.1)
+    model.LocalTransform:SetRotateDegree(0.0, 0.0, 180.0)
+    model.LocalTransform:SetTranslate(2.5, 0.0, 0.0)
+    g_s_AnimCtrl = model:GetControllerByName("ModelController")
+    g_s_AnimCtrl:SetSkinAnimationConfig("Data/SampleLua/models/actors/swk/anim.xml")
+    local anim = g_s_AnimCtrl:GetAnimByName("show0")	
+    anim:SetPlayOnce(false)
+    anim:SetFrequency(1.0)
+    g_s_AnimCtrl:PlayAnim(anim)
