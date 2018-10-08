@@ -155,3 +155,6 @@ UI被称为用户界面，这里包含各种UI控件的集合。在UI中最基�
 		s_PrintMsg("UICT_SLIDERCHANGED"..perc)
 	end
     end
+
+### 总结
+通过SampleLua项目基本可以理解引擎在3D场景，UI界面处理的方法。通过代码的方式可以创建任意需要的界面。使用Lua开发用户界面非常的快速。将会加快项目的开发进程。
