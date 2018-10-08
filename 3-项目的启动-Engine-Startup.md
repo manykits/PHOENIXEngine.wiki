@@ -22,8 +22,8 @@ boost.list是引用程序启动时加载的项目（不应该教.list，未来�
 boost.lua是项目启动时调用的脚本文件，在这个文件中当然也可以重写项目的启动项目
 
     function boost()
-	PX2_APP:SetBoostSize(Sizef(1136, 640))
-	PX2_APP:SetShowInfo(true)
+        PX2_APP:SetBoostSize(Sizef(1136, 640))
+        PX2_APP:SetShowInfo(true)
     end
     boost()
 
