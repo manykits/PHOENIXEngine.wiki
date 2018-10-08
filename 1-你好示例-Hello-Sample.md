@@ -104,7 +104,7 @@ UI被称为用户界面，这里包含各种UI控件的集合。在UI中最基�
 在回调函数中，我们对按钮的相应进行了相关处理
 
     function s_Callback(objPtr, callType)
-	local obj = Cast:ToO(objPtr)
+        local obj = Cast:ToO(objPtr)
 	
 	local name = obj:GetName()
 	if UICT_PRESSED==callType then
