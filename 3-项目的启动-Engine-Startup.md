@@ -24,8 +24,8 @@ boost.lua是项目启动时调用的脚本文件，在这个文件中当然也�
     function boost()
 	PX2_APP:SetBoostSize(Sizef(1136, 640))
 	PX2_APP:SetShowInfo(true)
-   end
-   boost()
+    end
+    boost()
 
 整个引擎的启动的配置由boost文件决定，project和plugin决定了需要加载的内容
 
