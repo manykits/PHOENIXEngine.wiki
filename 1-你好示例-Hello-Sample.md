@@ -12,6 +12,8 @@ UI被称为用户界面，这里包含各种UI控件的集合。在UI中最基�
 ### SampleLua
 查看我们的核心项目SampleLua的项目，
 
+![](PHOENIXEngine/Documentation/ShowImagesGitHub/imgwiki/samplelua.png)
+
 `scripts/lua/play.lua`
 
 是我们的启动脚本，当项目启动之前会调用preplay()函数，当项目启动时会调用play()函数。在play中，调用了sampleLua_Sample()函数，这里是我们所有项目功能写入的地方。
@@ -59,3 +61,25 @@ UI被称为用户界面，这里包含各种UI控件的集合。在UI中最基�
     model:AttachController(Cast:ToSC(ctrlSphere.__object))
 
 引擎支持面向对象的Lua编程，你可以通过创建角色控制器，操纵模型，就像UnityEngine的组件一样。	
+
+    local mainCameraNode = scene:GetMainCameraNode()
+    local cameraPlayCtrl = PX2_CREATER:CreateCameraPlayController()
+    model:AttachController(cameraPlayCtrl)
+    cameraPlayCtrl:SetCameraNode(mainCameraNode)
+    cameraPlayCtrl:SetCameraDistance(60.0)
+    cameraPlayCtrl:SetCameraDist(30.0, 60.0)
+    cameraPlayCtrl:ResetPlay()
+
+获得场景相机，并且为相机创建一个控制器，添加控制器到一个节点中。
+
+    local rectangle = PX2_CREATER:CreateMovable_Rectangle()
+    scene:AttachChild(rectangle)
+    rectangle.LocalTransform:SetUniformScale(10.0)
+
+为场景添加一个相机
+
+    local sky = PX2_CREATER:CreateSkyBox("Data/engine/sky/skybox/thickcloudswater/")
+    scene:AttachChild(sky)
+
+创建天空
+
