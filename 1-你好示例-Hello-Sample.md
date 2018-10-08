@@ -12,7 +12,7 @@ UI被称为用户界面，这里包含各种UI控件的集合。在UI中最基�
 ### SampleLua
 查看我们的核心项目SampleLua的项目，
 
-![](PHOENIXEngine/Documentation/ShowImagesGitHub/imgwiki/samplelua.png)
+![](https://github.com/manykits/PHOENIXEngine/blob/master/Documentation/ShowImagesGitHub/imgwiki/samplelua.png)
 
 `scripts/lua/play.lua`
 
