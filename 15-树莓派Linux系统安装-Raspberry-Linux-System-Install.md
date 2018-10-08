@@ -10,10 +10,10 @@
 	安装下载好的Win32DiskImager，然后启动。
 ### 第二步
 	点击文件夹图标选择之前下载的镜像文件
-![	select_image](https://github.com/manykits/PHOENIXEngine/blob/master/docs/img/select_image.png) 
+![](https://github.com/manykits/PHOENIXEngine/blob/master/Documentation/ShowImagesGitHub/img/select_image.png)
 
 ### 第三步
 	在设备下拉框选择插入的SD卡(一定要选对，写入操作会进行格式化操作）
-![	select_dev](https://github.com/manykits/PHOENIXEngine/blob/master/docs/img/select_dev.png)
+![](https://github.com/manykits/PHOENIXEngine/blob/master/Documentation/ShowImagesGitHub/img/select_dev.png)
 ### 第四步
 	点击"写入"等待完成。完成后将SD卡插入树莓派卡槽开启电源，树莓派即可启动。
