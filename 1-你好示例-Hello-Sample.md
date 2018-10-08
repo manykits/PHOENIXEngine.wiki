@@ -14,33 +14,34 @@ UI被称为用户界面，这里包含各种UI控件的集合。在UI中最基�
 
 ![](https://github.com/manykits/PHOENIXEngine/blob/master/Documentation/ShowImagesGitHub/imgwiki/samplelua.png)
 
-`scripts/lua/play.lua`
-
 是我们的启动脚本，当项目启动之前会调用preplay()函数，当项目启动时会调用play()函数。在play中，调用了sampleLua_Sample()函数，这里是我们所有项目功能写入的地方。
+    scripts/lua/play.lua
+
+设置引擎Canvas和场景Canvas的清空颜色，场景Canvas是引擎Canvas的字Canvas，所以引擎的Canvas首先清空，然后场景的Canvas会覆盖引擎的Canvas进行再一次清空。
 
     PX2_ENGINECANVAS:SetClearColor(Float4.BLACK)
     PX2_ENGINESCENECANVAS:SetClearColor(Float4.BLACK)
 
-设置引擎Canvas和场景Canvas的清空颜色，场景Canvas是引擎Canvas的字Canvas，所以引擎的Canvas首先清空，然后场景的Canvas会覆盖引擎的Canvas进行再一次清空。
+将mp3文件输出到一个可写目录。mp3文件是一种流媒体文件，如果直接读入到内存，占用内存太大，通常是将其写入的一个可写目录，通过流媒体的方式进行读取。
 
     local musicName = "thelittleadventurer.mp3"
     PX2_RM:ReWriteFileToWriteablePath("Data/SampleLua/media/music/"..musicName, musicName)
     local dstPath = ResourceManager:GetWriteablePath()..musicName
     PX2_SS:PlayMusic(0, dstPath, true, 0.0)
 
-将mp3文件输出到一个可写目录。mp3文件是一种流媒体文件，如果直接读入到内存，占用内存太大，通常是将其写入的一个可写目录，通过流媒体的方式进行读取。
+创建一个场景，设置为项目的场景。
 
     local scene = Scene:New()
     PX2_PROJ:SetScene(scene)
 
-创建一个场景，设置为项目的场景。
+为场景中添加一个盒子，设置位置和缩放等参数。
 
     local box = PX2_CREATER:CreateMovable_Box()
     scene:AttachChild(box)
     box.LocalTransform:SetTranslateZ(1.0)
     box.LocalTransform:SetUniformScale(2.0)
 
-为场景中添加一个盒子，设置位置和缩放等参数。
+创建一个3D模型，并且加载3D资源，设置缩放和旋转相关参数，通过控制器播放一个动画。引擎蒙皮谷歌动画支持的非常强大，用户不需要将动作一个个导出来，只需要将整个模型导出来，就可以进行播放，并且通过ModelController对动画进行各种相关的操作。包含设置动画播放频率。
 
     local model = PX2_CREATER:CreateNode_Model("Data/SampleLua/models/actors/swk/model.px2obj")
     scene:AttachChild(model)
@@ -54,13 +55,13 @@ UI被称为用户界面，这里包含各种UI控件的集合。在UI中最基�
     anim:SetFrequency(1.0)
     g_s_AnimCtrl:PlayAnim(anim)
 
-创建一个3D模型，并且加载3D资源，设置缩放和旋转相关参数，通过控制器播放一个动画。引擎蒙皮谷歌动画支持的非常强大，用户不需要将动作一个个导出来，只需要将整个模型导出来，就可以进行播放，并且通过ModelController对动画进行各种相关的操作。包含设置动画播放频率。
+引擎支持面向对象的Lua编程，你可以通过创建角色控制器，操纵模型，就像UnityEngine的组件一样。	
 
     local ctrlSphere = ActorCtrl:New({val = 1000, _name="Sphere"})
     ctrlSphere._val = 1000
     model:AttachController(Cast:ToSC(ctrlSphere.__object))
 
-引擎支持面向对象的Lua编程，你可以通过创建角色控制器，操纵模型，就像UnityEngine的组件一样。	
+获得场景相机，并且为相机创建一个控制器，添加控制器到一个节点中。
 
     local mainCameraNode = scene:GetMainCameraNode()
     local cameraPlayCtrl = PX2_CREATER:CreateCameraPlayController()
@@ -70,16 +71,87 @@ UI被称为用户界面，这里包含各种UI控件的集合。在UI中最基�
     cameraPlayCtrl:SetCameraDist(30.0, 60.0)
     cameraPlayCtrl:ResetPlay()
 
-获得场景相机，并且为相机创建一个控制器，添加控制器到一个节点中。
+为场景添加一个相机
 
     local rectangle = PX2_CREATER:CreateMovable_Rectangle()
     scene:AttachChild(rectangle)
     rectangle.LocalTransform:SetUniformScale(10.0)
 
-为场景添加一个相机
+创建天空
 
     local sky = PX2_CREATER:CreateSkyBox("Data/engine/sky/skybox/thickcloudswater/")
     scene:AttachChild(sky)
 
-创建天空
+添加UI相关函数，添加各种控件，设置控件的相应函数等。例如，为整个UI层添加一个UIFrame，并且在UIFrame上添加一个按钮
+    local ui = PX2_PROJ:GetUI()
+	
+    local frame = UIFrame:New()
+    ui:AttachChild(frame)
+    frame.LocalTransform:SetTranslateY(-1.0)
+    frame:SetAnchorHor(0.0, 1.0)
+    frame:SetAnchorVer(0.0, 1.0)
 
+    local but = UIButton:New()
+    frame:AttachChild(but)
+    but:SetName("ButHome")
+    but:SetAnchorHor(0.0, 0.0)
+    but:SetAnchorVer(1.0, 1.0)
+    but:SetSize(50, 50)
+    but:SetAnchorParamHor(50, 50)
+    but:SetAnchorParamVer(-100, -100)
+    but:SetScriptHandler("s_Callback")	
+
+在回调函数中，我们对按钮的相应进行了相关处理
+
+    function s_Callback(objPtr, callType)
+	local obj = Cast:ToO(objPtr)
+	
+	local name = obj:GetName()
+	if UICT_PRESSED==callType then
+		if "But0"==name then
+			s_PrintMsg("UICT_PRESSED But0")
+		elseif "But1"==name then
+			s_PrintMsg("UICT_PRESSED But1")
+		elseif "But2"==name then		
+			s_PrintMsg("UICT_PRESSED But2")
+		end
+	elseif UICT_RELEASED==callType then
+		if "ButHome" == name then
+			g_s_UIFrame:Show(not g_s_UIFrame:IsShow())
+		elseif "ButAnim0" == name then
+			g_s_AnimCtrl:PlayAnimByName("walk")
+		elseif "ButAnim1" == name then
+			g_s_AnimCtrl:PlayAnimByName("attack0")
+		elseif "But0"==name then
+			s_PrintMsg("UICT_RELEASED But0")
+		elseif "But1"==name then
+			s_PrintMsg("UICT_RELEASED But1")
+		elseif "But2"==name then		
+			s_PrintMsg("UICT_RELEASED But2")
+		end
+	elseif UICT_RELEASED_NOTPICK==callType then
+		s_PrintMsg("UICT_RELEASED_NOTPICK")
+	elseif UICT_CHECKED==callType then
+		s_PrintMsg("UICT_CHECKED")
+	elseif UICT_DISCHECKED==callType then
+		s_PrintMsg("UICT_DISCHECKED")
+	elseif UICT_EDITBOX_TEXTCHANGED==callType then
+		s_PrintMsg("UICT_EDITBOX_TEXTCHANGED")
+	elseif UICT_EDITBOX_ENTER==callType then
+		s_PrintMsg("UICT_EDITBOX_ENTER")
+	elseif UICT_LIST_SELECTED==callType then
+		s_PrintMsg("UICT_LIST_SELECTED")
+	elseif UICT_COMBOBOX_CHOOSED==callType then
+		s_PrintMsg("UICT_COMBOBOX_CHOOSED")
+	elseif UICT_TREE_SELECTED==callType then
+		s_PrintMsg("UICT_TREE_SELECTED")
+	elseif UICT_COLOR_SELECT==callType then
+		s_PrintMsg("UICT_COLOR_SELECT")
+	elseif UICT_ROUND_DRAG==callType then
+		local dirSimple = obj:GetDragingDirSimple()
+		s_PrintMsg("UICT_ROUND_DRAG"..dirSimple)
+	elseif UICT_SLIDERCHANGED==callType then
+		local perc = obj:GetPercent()
+		s_PrintMsg("UICT_SLIDERCHANGED"..perc)
+	end
+    end
