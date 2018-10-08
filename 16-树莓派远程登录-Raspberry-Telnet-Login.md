@@ -33,7 +33,7 @@ would you like to enter a view-only password(y/n)?
 	
 	使用VNC-Viewer-5.3.2-Windows-64bit.exe;在VNCServer 输入 172.16.1.51::5901或者172.16.1.51::1；在 Password 输入 “连接密码” 登录
 	
-![vncconnect](https://github.com/manykits/PHOENIXEngine/blob/master/docs/img/vncconnect.png?raw=true)
+![](https://github.com/manykits/PHOENIXEngine/blob/master/Documentation/ShowImagesGitHub/img/vncconnect.png)
 ## 2.远程登录法
 
 需预先安装VNC（见VNC法）
@@ -85,4 +85,4 @@ Windows上下载FileZilla: https://pan.baidu.com/s/1zEqeOvPmgAluohQMscyaig
 
 	在主机输入sftp + ip地址，例如：172.16.1.51
 	输入树莓派用户名“pi”和密码“raspberry”登录，端口不用输入，点击快速连接
-![ftpconnect](https://github.com/manykits/PHOENIXEngine/blob/master/docs/img/ftpconnect.png?raw=true)
+![](https://github.com/manykits/PHOENIXEngine/blob/master/Documentation/ShowImagesGitHub/img/ftpconnect.png)
