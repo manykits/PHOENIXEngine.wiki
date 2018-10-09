@@ -8,7 +8,7 @@ Core，Graphics，Mathematics从WildMagic5发展而来，想要学习了解WildM
 
 	class Object
 	{
-
+                // 有效，激活功能
 	public:
 		virtual void Enable(bool enable);
 		bool IsEnable() const;
@@ -24,7 +24,6 @@ Core，Graphics，Mathematics从WildMagic5发展而来，想要学习了解WildM
 		bool IsDerived (const Rtti& type) const;
 		bool IsExactlyTypeOf (const Object* object) const;
 		bool IsDerivedTypeOf (const Object* object) const;
-		static const Rtti TYPE;
 
 		// 用户数据
 	public:
@@ -48,8 +47,6 @@ Core，Graphics，Mathematics从WildMagic5发展而来，想要学习了解WildM
 		const std::string& GetResourcePath () const;
 		const FString& GetResourcePathFString() const;
 
-		Stream *mCurStream; //当前用于序列化的
-
 		// 名称
 	public:
 		virtual void SetName(const std::string& name);
@@ -69,9 +66,6 @@ Core，Graphics，Mathematics从WildMagic5发展而来，想要学习了解WildM
 		virtual Object* GetObjectByID(int id);
 		virtual void GetAllObjectsByID(int id,
 			std::vector<Object*>& objects);
-
-	private:
-		int mID;
 
 		// 事件
 	public:
@@ -98,7 +92,7 @@ Core，Graphics，Mathematics从WildMagic5发展而来，想要学习了解WildM
 		bool IsRegistedToScriptSystem();
 
 		// 属性
-		// 编辑器中使用
+		// 编辑器中使用，自动生存属性列表
 	public:
 		enum PropertyType
 		{
