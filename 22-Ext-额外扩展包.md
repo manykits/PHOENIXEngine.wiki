@@ -10,18 +10,18 @@
 
 **UI**是一个功能完备的UI系统，UI支持页面自适应，适应不同屏幕的界面。例如
 
-	mGitHubBut = UIButton::New("ButGitHub");
+	auto btn = UIButton::New("ButGitHub");
 	topFrame->AttachChild(mGitHubBut);
-	mGitHubBut->SetAnchorHor(0.0f, 1.0f);
-	mGitHubBut->SetAnchorParamHor(textWdith + 15.0f,-95.0f);
-	mGitHubBut->SetHeight(20.0f);
-	mGitHubBut->GetPicBoxAtState(UIButtonBase::BS_NORMAL)->SetPicBoxType(UIPicBox::PBT_NINE);
-	mGitHubBut->GetPicBoxAtState(UIButtonBase::BS_NORMAL)->SetTexture("Data/engine/whitern.png");
-	mGitHubBut->SetStateBrightness(UIButtonBase::BS_HOVERED, 1.2f);
-	mGitHubBut->SetStateBrightness(UIButtonBase::BS_PRESSED, 1.1f);
-	mGitHubBut->CreateAddText("https://github.com/manykits/PHOENIXEngine");
-	mGitHubBut->GetFText()->SetAnchorParamHor(4.0f, 10.0f);
-	mGitHubBut->GetText()->SetFontScale(0.62f);
-	mGitHubBut->GetText()->SetFontStyle(FES_UNDERLINE);
-	mGitHubBut->GetText()->SetAligns(TEXTALIGN_LEFT | TEXTALIGN_VCENTER);
-	mGitHubBut->AddVisitor(this);
+	btn->SetAnchorHor(0.0f, 1.0f);
+	btn->SetAnchorParamHor(textWdith + 15.0f,-95.0f);
+	btn->SetHeight(20.0f);
+	btn->GetPicBoxAtState(UIButtonBase::BS_NORMAL)->SetPicBoxType(UIPicBox::PBT_NINE);
+	btn->GetPicBoxAtState(UIButtonBase::BS_NORMAL)->SetTexture("Data/engine/whitern.png");
+	btn->SetStateBrightness(UIButtonBase::BS_HOVERED, 1.2f);
+	btn->SetStateBrightness(UIButtonBase::BS_PRESSED, 1.1f);
+	btn->CreateAddText("https://github.com/manykits/PHOENIXEngine");
+	btn->GetFText()->SetAnchorParamHor(4.0f, 10.0f);
+	btn->GetText()->SetFontScale(0.62f);
+	btn->GetText()->SetFontStyle(FES_UNDERLINE);
+	btn->GetText()->SetAligns(TEXTALIGN_LEFT | TEXTALIGN_VCENTER);
+	btn->AddVisitor(this);
