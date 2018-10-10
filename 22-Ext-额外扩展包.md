@@ -9,6 +9,7 @@
 **Terrains**是一个地形系统，地形系统以Page为单位，支持无限扩展。
 
 **UI**是一个功能完备的UI系统，UI支持页面自适应，适应不同屏幕的界面。例如
+
 	mGitHubBut = UIButton::New("ButGitHub");
 	topFrame->AttachChild(mGitHubBut);
 	mGitHubBut->SetAnchorHor(0.0f, 1.0f);
