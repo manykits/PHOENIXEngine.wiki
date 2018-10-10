@@ -26,9 +26,11 @@ Stream，InStream，OutStream用来对对象进行序列化。例如
 
 **Net**从PocoLib发展而来，并且加入的一个跨平台的游戏服务器引擎，在Windows平台上使用IOCP完成端口，在Linux平台使用Epoll模型。同时还支持一个Http服务器和一个WebSocket服务器。
 如果想要启动一个服务器，可以直接从Server派生，例如
+
     mEngineServer = new0 EngineServer(Server::ST_POLL, EngineServerPort);
     mEngineServer->Start();
 
 当启用客户端连接时候，启用一个客户端连接器，例如引擎中的EngineClientConnector
 
 **Unity**则是一个包含众多功能的一个工具集Lib，包含Accout，Arduino，Bluetooth，CSV，Curl，ResourceManager，DataBase，SoundSystem，Voice等。其中语音识别是一个跨平台识别方案，包含了跨平台的录音和播放。
+
