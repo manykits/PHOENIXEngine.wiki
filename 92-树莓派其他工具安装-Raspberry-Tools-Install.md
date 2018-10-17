@@ -66,4 +66,5 @@
     sudo service vsftpd restart
 
     5.连接使用FileZilla
+    在树莓派上使用ifconfig查看ip，在FileZilla客户端输入ip，树莓派默认用户名为pi，密码为raspberry
 
