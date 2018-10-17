@@ -43,12 +43,13 @@
 
 ### 安装启动FPT服务器 vsftpd
 
+    1.安装
     sudo apt-get install -y vsftpd
 
+    2.启动服务
     sudo service vsftpd start
 
-    配置 vsftpd
-
+    3.配置 vsftpd
     // 打开配置文件 
     sudo vim /etc/vsftpd.conf
     // 修改如下内容
@@ -61,6 +62,6 @@
     # 对文件上传权限修改
     local_umask=022
 
-    // 配置完成后重新启动vsftpd服务
+    4.配置完成后重新启动vsftpd服务
     sudo service vsftpd restart
 
