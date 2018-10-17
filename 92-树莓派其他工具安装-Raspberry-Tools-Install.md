@@ -40,3 +40,27 @@
 ### 安装视频播放器
 
     sudo apt-get install vlc
+
+### 安装启动FPT服务器 vsftpd
+
+    sudo apt-get install -y vsftpd
+
+    sudo service vsftpd start
+
+    配置 vsftpd
+
+    // 打开配置文件 
+    sudo vim /etc/vsftpd.conf
+    // 修改如下内容
+    # 允许本地访问
+    local_enable=YES
+    # 允许写操作
+    write_enable=YES
+    # 不允许匿名登录
+    anonymous_enable=NO
+    # 对文件上传权限修改
+    local_umask=022
+
+    // 配置完成后重新启动vsftpd服务
+    sudo service vsftpd restart
+
