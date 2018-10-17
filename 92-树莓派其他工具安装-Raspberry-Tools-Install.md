@@ -65,3 +65,5 @@
     4.配置完成后重新启动vsftpd服务
     sudo service vsftpd restart
 
+    5.连接使用FileZilla
+
