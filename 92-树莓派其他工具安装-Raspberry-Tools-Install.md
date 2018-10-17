@@ -51,7 +51,7 @@
 
     3.配置 vsftpd
     // 打开配置文件 
-    sudo vim /etc/vsftpd.conf
+    sudo vim /etc/vsftpd.conf 官方树莓派系统没有vim，也可以使用 sudo nano /etc/vsftpd.conf
     // 修改如下内容
     # 允许本地访问
     local_enable=YES
