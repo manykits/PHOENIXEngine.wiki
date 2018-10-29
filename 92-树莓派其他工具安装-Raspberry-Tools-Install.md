@@ -62,6 +62,8 @@
     # 对文件上传权限修改
     local_umask=022
 
+    使用nano，ctrl+X退出，Y保存
+
     4.配置完成后重新启动vsftpd服务
     sudo service vsftpd restart
 
